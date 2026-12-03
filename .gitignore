@@ -1,0 +1,33 @@
+# --- Secretos: NUNCA versionar ---
+.env
+.env.*
+!.env.example
+
+# --- Datos: la base de datos y sus copias nunca van al repositorio ---
+data/
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Editores / entorno local ---
+.idea/
+.vscode/
+.claude/settings.local.json
+*.log
